@@ -19,7 +19,7 @@ $\lambda x.x$
 $\lambda x.y$
 $\lambda x.\lambda y.a$
 
-![[Drawing 2025-04-08 16.04.30.svg]]
+![[Drawing 2025-04-08 16.04.30.excalidraw.svg]]
 
 # Beta Reduction
 To apply or call a function (to reduce the expression)

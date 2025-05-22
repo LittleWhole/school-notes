@@ -15,7 +15,7 @@ $$
 \mathbf{D}=\mathrm{diag}(d_{11}, d_{22},\dots,d_{nn})
 $$
 where $d_{ii}=\text{number of edges arriving at vertex i}$.
-![[Drawing 2024-10-31 14.16.40.svg]]
+![[Drawing 2024-10-31 14.16.40.excalidraw.svg]]
 $$
 \mathbf{D}=\mathrm{diag}(2,3,2,2,3)
 $$

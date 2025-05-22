@@ -39,7 +39,7 @@ $$
 \mathbf{x} \in \mathrm{span}\{\bar{\mathbf{v}}_{2}, \bar{\mathbf{v}}_{3}, \dots , \bar{\mathbf{v}}_{n}\}
 $$
 rewritten as $x \perp \bar{\mathbf{v}}_{1}$, means x is in 
-![[Drawing 2024-11-12 14.22.24.svg]]
+![[Drawing 2024-11-12 14.22.24.excalidraw.svg]]
 
 Implies
 $$
